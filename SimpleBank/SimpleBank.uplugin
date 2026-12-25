@@ -1,9 +1,9 @@
 {
 	"FileVersion": 3,
 	"Version": 0,
-	"VersionName": "0.9.7",
+	"VersionName": "0.9",
 	"FriendlyName": "ArmoredTransport_SouthernSubway",
-	"Description": "",
+	"Description": "Alright you chops, we got an armoured Transport passing by the Southern Corner Subway station. A perfect opportunity for us to snatch it up and take it for ourselves!\r\nWe paid up one of the local construction workers for them to \"protest\" a bit against GenSec. Lets see if they hold up their promise.",
 	"Category": "Modding",
 	"CreatedBy": "Greedman, Nadz",
 	"CreatedByURL": "https://greedman.vercel.app",
@@ -22,13 +22,16 @@
 		}
 	],
 	"EnabledByDefault": true,
-	"SemVersion": "0.9.7",
-	"ModPageURL": "",
+	"SemVersion": "0.9",
+	"ModPageURL": "https://modworkshop.net/mod/60294",
 	"ModEnvironment": "Client",
 	"ModLoaderVersion": "EA_0.1.0",
 	"ModAuthors": [
-		"Greedman",
-		"Nadz"
+		"Greedman - Original Idea & Level Design",
+		"Nadz - Lightpass & Other Help",
+		"Pinki_Ninja - Testing",
+		"Braidy08 - Also Testing",
+		"Nick - Also Also Testing"
 	],
 	"RequiredOnRemote": false
 }
