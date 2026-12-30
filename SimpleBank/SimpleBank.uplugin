@@ -33,5 +33,12 @@
 		"Braidy08 - Also Testing",
 		"Nick - Also Also Testing"
 	],
-	"RequiredOnRemote": false
+	"RequiredOnRemote": false,
+	"LocalizationTargets": [
+		{
+			"Name": "SimpleBank",
+			"LoadingPolicy": "Game",
+			"ConfigGenerationPolicy": "Never"
+		}
+	]
 }
